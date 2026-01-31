@@ -1,0 +1,21 @@
+{
+  "name": "Google Play Store",
+  "short_name": "Play Store",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#131314",
+  "theme_color": "#131314",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/5WBGZBp3/google-play-store-mobile-apps-logo-free-png.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/5WBGZBp3/google-play-store-mobile-apps-logo-free-png.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
